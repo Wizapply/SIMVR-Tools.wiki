@@ -11,6 +11,8 @@
 
 # SIMVRとアプリケーションの認証について
 
+# SIMVR動作パラメータについて
+
 # SIMVRのツール群を利用について
 ## Windows APIで開発
 ## Linux GCCで開発
