@@ -1,20 +1,20 @@
 ﻿ここでは、SIMVR向けアプリケーション開発についての使い方をまとめています。  
 初期セットアップからSIMVR動作までの流れを説明しています。
 
-![logo](wiki/resources/logo.png)
+![logo](wiki/resources/logo.png)  
 
 # SIMVRの機器使用上の注意事項について
 マニュアルは下記PDFを必ずご確認の上、安全にご利用ください。
 ## ダウンロード：[**SIMVR_Manual.pdf**](https://github.com/Wizapply/SIMVR-Tools/blob/master/SIMVR_Manual.pdf)
 ## ホームポジションでの乗降
 製品が足場ユニットにしっかりと着地している事をホームポジションと言います。このホームポジションになっている事を必ず確認してから製品に搭乗してください。  
-![home01](wiki/resources/home01.jpg)
-![home02](wiki/resources/home02.jpg)
+![home01](wiki/resources/home01.jpg)  
+![home02](wiki/resources/home02.jpg)  
 ## 緊急停止スイッチ
 SIMVRには緊急停止ボタンが付属しています。このボタンを押すと、SIMVRへの電源供給を止めることが可能です。また、ゲーム側で緊急停止ボタンが押されたことを検知することもできます。  
-![EmergencyButtonPicture](wiki/resources/EmergencyButtonPicture.jpg)
+![EmergencyButtonPicture](wiki/resources/EmergencyButtonPicture.jpg)  
 ボタンは押下するとロックされます。矢印の方向に回して、ロックを解除できます。   
-![EmergencyButton](wiki/resources/EmergencyButton.jpg)
+![EmergencyButton](wiki/resources/EmergencyButton.jpg)  
 
 # SIMVRとアプリケーションの認証について
 実機で稼働させるためにライセンス認証が必要です。開発用としてご購入いただいたお持ちのSIMVRでのみご利用が認められておりますので、別のSIMVRによるビジネスや展示会等でご利用の際は追加でライセンスが必要です。
