@@ -17,6 +17,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 ![EmergencyButton](wiki/resources/EmergencyButton.jpg)  
 
 # SIMVRとアプリケーションの認証について
+![home03](wiki/resources/home03.jpg)  
 実機で稼働させるためにライセンス認証が必要です。開発用としてご購入いただいたお持ちのSIMVRでのみご利用が認められておりますので、別のSIMVRによるビジネスや展示会等でご利用の際は追加でライセンスが必要です。
 
 開発しているアプリケーションを認証するには[**SIMVRキーのオンライン発行**](http://simvr01.com/simvrkeygen/)でキーを取得してください。  
