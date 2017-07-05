@@ -30,8 +30,19 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 6. プログラム実行してSIMVRとの認証ができれば完了です。  
 ![logo](wiki/resources/home04.png)  
 
+### 一般に開発できるSIMVRのシリアル番号
+| 提供されている場所名 | SIMVRシリアル番号 |
+|:-----------|------------:|
+| 自遊空間NEXT蒲田西口店 | [SIMVRPJKAAR0R34](http://simvr01.com/simvrkeygen/?sl=SIMVRPJKAAR0R34) | 
+| リクルートATL | [SIMVRQ9CFY4NC3E](http://simvr01.com/simvrkeygen/?sl=SIMVRQ9CFY4NC3E) |
+| Future Tech Hub | [SIMVRA55NEEPB5A](http://simvr01.com/simvrkeygen/?sl=SIMVRA55NEEPB5A) |
+
+
 # SIMVR動作パラメータについて
 SIMVRに与えるパラメータについての解説です。
+
+| パラメータ | 解説 |
+|:-----------|------------:|
 
 # SIMVRのツール群を利用について
 ### Windows APIで開発
