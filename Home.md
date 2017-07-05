@@ -30,9 +30,10 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 6. プログラム実行してSIMVRとの認証ができれば完了です。
 
 # SIMVR動作パラメータについて
+SIMVRに与えるパラメータについての解説です。
 
 # SIMVRのツール群を利用について
-## Windows APIで開発
-## Linux GCCで開発
-## Unity5を用いて開発
-## UnrealEngine 4を用いて開発
+### Windows APIで開発
+### Linux GCCで開発
+### Unity5を用いて開発
+### UnrealEngine 4を用いて開発
