@@ -76,6 +76,8 @@ SIMVRの状態についての解説です。
 | CanNotCertificate | 9 | SIMVRの認証に失敗しました。 | 
 | CalibrationRetry | 10 | SIMVRの再度原点復帰中です。 | 
 
+またゲームエンジン内でユーティリティのスクリプトがこれらのパラメータを直接制御する場合がありますので、各種別途ご確認ください。
+
 # SIMVRのツール群を利用について
 ### Windows APIで開発
 ### Linux GCCで開発
