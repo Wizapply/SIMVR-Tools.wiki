@@ -1,0 +1,1 @@
+# Linux GCCで開発
