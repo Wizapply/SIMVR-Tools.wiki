@@ -43,7 +43,10 @@ SIMVRに与えるパラメータについての解説です。
 
 | パラメータ | 解説 |
 |:-----------|------------:|
-
+| SIMVR Status ||
+| SIMVR Status ||
+| SIMVR Status ||
+| SIMVR Status ||
 # SIMVRのツール群を利用について
 ### Windows APIで開発
 ### Linux GCCで開発
