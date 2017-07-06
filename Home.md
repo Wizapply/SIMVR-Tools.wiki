@@ -32,7 +32,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 
 ### 一般に開発できるSIMVRのシリアル番号
 | 提供されている場所名 | SIMVRシリアル番号 |
-|:-----------|------------:|
+|-----------|:------------|
 | 自遊空間NEXT蒲田西口店 | [SIMVRPJKAAR0R34](http://simvr01.com/simvrkeygen/?sl=SIMVRPJKAAR0R34) | 
 | リクルートATL | [SIMVRQ9CFY4NC3E](http://simvr01.com/simvrkeygen/?sl=SIMVRQ9CFY4NC3E) |
 | Future Tech Hub | [SIMVRA55NEEPB5A](http://simvr01.com/simvrkeygen/?sl=SIMVRA55NEEPB5A) |
@@ -40,13 +40,41 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 
 # SIMVR動作パラメータについて
 SIMVRに与えるパラメータについての解説です。
+| パラメータ | API | 解説 |
+|-----------|-----------|:------------|
+| SIMVR Status | GetState() | 現在接続しているSIMVRの状態を表示します。 ステータスパラメータは下記表をご確認ください。 |
+| Enable Axis Processer |SetAxisProcessingMode()<br />GetAxisProcessingMode()| このチェックがついている状態ではSIMVR Controller Modeとなり Roll,Pitch,Yaw,Heave,Sway,Surgeの6軸を基本とした挙動を作成することができます。 チェックが外れている状態では、SIMVR Direct Position Modeとなり、Axis 1~4の直接制御を行います(非推奨) |
+| Roll |  |
+| Pitch |  |
+| Yaw |  |
+| Heave |  |
+| Sway |  |
+| Surge |  |
+| Enable Origin | SetOriginMode()<br />GetAxisProcessingMode() | チェックがついている間、SIMVRを強制的にホームポジションに設定します。 |
+| Speed |  |
+| Accelerate |  |
+| Speed Yaw |  |
+| Accelerate Yaw |  |
+| Rotation Motion Ratio |  |
+| Gravity Motion Ratio |  |
+| Speed |  |
 
-| パラメータ | 解説 |
-|:-----------|------------:|
-| SIMVR Status ||
-| SIMVR Status ||
-| SIMVR Status ||
-| SIMVR Status ||
+SIMVRの状態についての解説です。
+| Enum値 | 整数値 | 解説 |
+|-----------|-----------|:------------|
+| ― | -1 | 何もしていません。 | 
+| Initial | 0 | 初期化しています。 | 
+| CanNotFindUsb | 1 | USBが接続されていません。 | 
+| CanNotFindSimvr | 2 | SIMVRが見つかりません。 | 
+| CanNotCalibration | 3 | SIMVRの原点復帰に失敗しました。 | 
+| TimeoutCalibration | 4 | SIMVRの原点復帰中にエラーが発生しました。 | 
+| Running | 5 | 正常動作中です。 | 
+| StopActuator | 6 | 一部のアクチュエータが停止してます。動作中です。 | 
+| ShutDownActuator | 7 | アクチュエータが停止してエラーが発生しました。 | 
+| Pause | 8 | 一時停止中です。 | 
+| CanNotCertificate | 9 | SIMVRの認証に失敗しました。 | 
+| CalibrationRetry | 10 | SIMVRの再度原点復帰中です。 | 
+
 # SIMVRのツール群を利用について
 ### Windows APIで開発
 ### Linux GCCで開発
