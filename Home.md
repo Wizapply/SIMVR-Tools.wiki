@@ -45,19 +45,19 @@ SIMVRに与えるパラメータについての解説です。
 |-----------|-----------|:------------|
 | SIMVR Status | GetState() | 現在接続しているSIMVRの状態を表示します。 ステータスパラメータは下記表をご確認ください。 |
 | Enable Axis Processer |SetAxisProcessingMode()<br />GetAxisProcessingMode()| このチェックがついている状態ではSIMVR Controller Modeとなり Roll,Pitch,Yaw,Heave,Sway,Surgeの6軸を基本とした挙動を作成することができます。 チェックが外れている状態では、SIMVR Direct Position Modeとなり、Axis 1~4の直接制御を行います(非推奨) |
-| Roll | SIMVRDataPacket.roll |  | 
-| Pitch | SIMVRDataPacket.pitch |  | 
-| Yaw | SIMVRDataPacket.yaw |  | 
-| Heave | SIMVRDataPacket.heave |  | 
-| Sway | SIMVRDataPacket.sway |  | 
-| Surge | SIMVRDataPacket.surge |  | 
+| Roll | SIMVRDataPacket.roll | SIMVR正面から見て、左右回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
+| Pitch | SIMVRDataPacket.pitch | SIMVR正面から見て、前後回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
+| Yaw | SIMVRDataPacket.yaw | SIMVR正面から見て、上下軸の回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
+| Heave | SIMVRDataPacket.heave | 上下移動で上下Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
+| Sway | SIMVRDataPacket.sway | SIMVR正面から見て、左右回転で左右Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
+| Surge | SIMVRDataPacket.surge | SIMVR正面から見て、前後回転で前後Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
 | Enable Origin | SetOriginMode()<br />GetAxisProcessingMode() | チェックがついている間、SIMVRを強制的にホームポジションに設定します。 |  | 
 | Speed | SIMVRDataPacket.speedAxis123 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 | 
 | Accelerate | SIMVRDataPacket.accelAxis123 | 4本のシリンダのうち、縦に伸びている3本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 | 
 | Speed Yaw | SIMVRDataPacket.speedAxis4 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 | 
 | Accelerate Yaw | SIMVRDataPacket.accelAxis4 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 | 
-| Rotation Motion Ratio | rotationMotionRatio |  | 
-| Gravity Motion Ratio | gravityMotionRatio |  | 
+| Rotation Motion Ratio | rotationMotionRatio | Roll,Pitch,Yawの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.3,最大値1.0,最小値0.0です。 | 
+| Gravity Motion Ratio | gravityMotionRatio | Heave,Sway,Surgeの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.7,最大値1.0,最小値0.0です。 | 
 
 SIMVRの状態についての解説です。
 
