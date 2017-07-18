@@ -1,7 +1,7 @@
 ﻿ここでは、SIMVR向けアプリケーション開発についての使い方をまとめています。  
 初期セットアップからSIMVR動作までの流れを説明しています。
 
-![logo](wiki/resources/logo.png)  
+![logo](resources/logo.png)  
 
 # SIMVRの機器使用上の注意事項について
 マニュアルは下記PDFを必ずご確認の上、安全にご利用ください。
