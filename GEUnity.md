@@ -1,7 +1,7 @@
 # Unity5を用いて開発
 ## はじめに
 ![unity01](resources/unity01.jpg)  
-1. Unity5以降をインストールします。Personal版も対応しております。
+1. Unity5以降をインストールします。Personal版も対応しております。https://unity3d.com/jp/get-unity/update
 2. UnityProjectのAssetウィンドウの`Assets`を右クリックしてコンテキストメニューの`Import Package`→`Custom Package`をクリックします。
 ![unity02](resources/unity02.png)  
 3. ファイル選択ウィンドウからSIMVR-Tools内の`simvrsdk_unity.unitypackage`を選択します。
