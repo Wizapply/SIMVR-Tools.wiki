@@ -5,8 +5,10 @@
 2. UnrealEngineで新しくプロジェクトを作る、または既存プロジェクトを準備します。
 3. `SIMVR-Tools`内の`build_ue4`フォルダ内のファイルすべてを「項目2.」で用意したフォルダにコピーします。
 ![ue02](resources/ue02.png) 
+
 4. `***.uproject`を右クリックし、 `Generate Visual Studio project Files` を実行してください。
 ![ue03](resources/ue03.png) 
+
 5. 生成された`***.sin`のプロジェクトをVisual Studioで開きます。
 6. 開いたプロジェクトをリビルドを行います。
 7. UnrealEngineを実行して問題なく稼働するか確認します。
