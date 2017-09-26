@@ -30,7 +30,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 6. プログラム実行してSIMVRとの認証ができれば完了です。  
 ![whome1](wiki/resources/home04.png)  
 ![whome2](wiki/resources/home05.png)  
-※UE4 64bit Editor : `C:\C:\Program Files\Epic Games\UE_4.16\Engine\Binaries\Win64`  
+※UE4 64bit Editor : `C:\Program Files\Epic Games\UE_4.16\Engine\Binaries\Win64\PublicKey.txt`  
 ※出力した実行ファイル（.exe）の場合は、大抵実行ファイルのディレクトリです。
 
 ### 一般に開発できるSIMVRのシリアル番号
