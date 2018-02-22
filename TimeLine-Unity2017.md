@@ -1,5 +1,5 @@
-﻿# TimeLineを用いた開発(Unity2017以降)
-## SIMVR用TImeLineのセットアップ
+﻿# Timeｌineを用いた開発(Unity2017以降)
+## SIMVR用TImeｌineのセットアップ
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
 2. Unityエディタのメニューバーから`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
@@ -13,21 +13,41 @@
 
 ![timeline03](resources/timeline03.png)  
 
-5. `Tracking Object`に追尾させたいターゲットのGameObjectを設定します。SIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
+5. SIMVR Time Line Moveの`Tracking Object`に追尾させたいターゲットのGameObjectを設定します。SIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
 
 ![timeline04](resources/timeline04.png)  
 
-6. Projectウィンドウで右クリックし、`Create`→`TimeLine`を選択します。
+6. Projectウィンドウで右クリックし、`Create`→`Timeline`を選択します。
 
 ![timeline05](resources/timeline05.png)  
 
-7. Unityエディタのメニューバーから`Window`→`TimeLine`を選択し、TimeLineウィンドウを表示させます。
+7. Unityエディタのメニューバーから`Window`→`Timeline`を選択し、Timeｌineウィンドウを表示させます。
 
 ![timeline06](resources/timeline06.png)  
 ![timeline07](resources/timeline07.png)  
 
+8. Timelineウィンドウから`Add`→`Playable Track`を選択し、Trackを作成します。
+
+![timeline08](resources/timeline08.png)  
+
+9. Trackを右クリックし、`Add Clip`から任意のClipを選択し、Timelineに配置します。
+
+![timeline09](resources/timeline09.png)
+
+10. 配置したそれぞれのクリップのパラメータを設定します。
+11. SIMVRSystemのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
+
+![timeline10](resources/timeline10.png)
+
+12.  手順6で作成したTimelineを`Playable Director`の`Playable`に設定します。
+
+![timeline11](resources/timeline11.png)
+
+13.  Sceneを実行して、SIMVRが正常に動作するか確認します。
 
 ※SIMVRを実際に稼働させるためには、SIMVRを認証させる必要がありますので、[**こちら**](Home#simvr%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認くださいませ。
+
+※Scene実行時には、毎回SIMVRとの接続処理を行うため、約2秒のロード時間が発生します。その際に受け取った信号は破棄しますので、ご注意ください。
 
 ## SIMVRControllerのパラメータについて
 | パラメータ名 | デフォルト | 解説 |
