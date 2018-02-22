@@ -1,5 +1,5 @@
-﻿# Timeｌineを用いた開発(Unity2017以降)
-## SIMVR用TImeｌineのセットアップ
+﻿# Timelineを用いた開発(Unity2017以降)
+## SIMVR用Timelineのセットアップ
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
 2. Unityエディタのメニューバーから`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
