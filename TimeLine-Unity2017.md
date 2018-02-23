@@ -4,12 +4,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [SIMVR用Timelineのセットアップ](##SIMVR用Timelineのセットアップ)
-- [SIMVR用Timelineのセットアップ](##SIMVRPACosWave)
+- [SIMVR用Timelineのセットアップ](#SIMVR用Timelineのセットアップ)
+- [SIMVR用Timelineのセットアップ](#SIMVRPACosWave)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-##SIMVR用Timelineのセットアップ
+## SIMVR用Timelineのセットアップ
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
 2. Unityエディタのメニューバーから`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
@@ -80,7 +80,7 @@ SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 | Accele Axis4　| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
 
 
-##SIMVRPAUniformMotion
+## SIMVRPAUniformMotion
 ![timeline13](resources/timeline13.png)
 
 OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、Positionに設定した位置までをTrackのDurationの時間を使って補完移動するPlayableTrackです。
@@ -92,7 +92,7 @@ OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、P
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
 
-##SIMVRPATweenMotion
+## SIMVRPATweenMotion
 ![timeline14](resources/timeline14.png)
 
 Startpositionから、Endpositionに設定した位置までをTrackのDurationの時間を使って補完移動するPlayableTrackです。
@@ -106,7 +106,7 @@ Startpositionから、Endpositionに設定した位置までをTrackのDuration�
 | End Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
 | Continuous Flg | FALSE | チェックをつけると、StartPositionを無視して、OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置を開始位置に設定します。  |
 
-##SIMVRPASpeed
+## SIMVRPASpeed
 ![timeline15](resources/timeline15.png)
 
 Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlayableTrackです。
@@ -132,7 +132,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Accelerate Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
 | Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの加速度を保持し、OnBehaviourPause時に保持した加速度に戻します。  |
 
-##SIMVRPASinWave
+## SIMVRPASinWave
 ![timeline17](resources/timeline17.png)
 
 開始角度と終了角度を設定したSin波を作成するPlayableTrackです。
@@ -147,7 +147,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | End Angle | 0 | SIn波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
 | Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
 
-##SIMVRPACosWave
+## SIMVRPACosWave
 ![timeline18](resources/timeline18.png)
 
 開始角度と終了角度を設定したCos波を作成するPlayableTrackです。
@@ -162,7 +162,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | End Angle | 0 | Cos波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
 | Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
 
-##SIMVRPAQuake
+## SIMVRPAQuake
 ![timeline19](resources/timeline19.png)
 
 最大値と最小値を設定したランダムな振動を作成するPlayableTrackです。
