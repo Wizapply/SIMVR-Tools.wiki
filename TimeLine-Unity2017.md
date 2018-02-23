@@ -64,8 +64,8 @@ SIMVRTimeLineMoverに直接値を入力をするPlayableTrackです。
 | Heave Behavior Force | 0.0 | 上下移動で上下Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
 | Sway Behavior Force | 0.0 | SIMVR正面から見て、左右回転で左右Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
 | Surge Behavior Force | 0.0 |SIMVR正面から見て、前後回転で前後Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 |
-| Speed Axis　123| 1 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
-| Accele Axis 123| 0.5 | 本のシリンダのうち、縦に伸びている3本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
+| Speed Axis　123 | 1 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
+| Accele Axis 123 | 0.5 | 本のシリンダのうち、縦に伸びている3本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
 | Speed Axis4　| 1.0 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
 | Accele Axis4　| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 |
 
@@ -81,4 +81,86 @@ OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置から、P
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
-|
+
+## SIMVRPATweenMotion
+![timeline14](resources/timeline14.png)
+
+Startpositionから、Endpositionに設定した位置までをTrackのDurationの時間を使って補完移動するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
+| Start Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
+| End Position | 0.0 | Trackの時間を使って移動させたい軸の位置を設定します。　最小値-1.0,最大値1.0です。  |
+| Continuous Flg | FALSE | チェックをつけると、StartPositionを無視して、OnBehaviourPlay時のSIMVR Controllerから取得したから軸位置を開始位置に設定します。  |
+
+## SIMVRPASpeed
+![timeline15](resources/timeline15.png)
+
+Timeline実行中にSIMVRのシリンダーの速度を動的に変更するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Speed Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
+| Speed Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
+| Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの速度を保持し、OnBehaviourPause時に保持した速度に戻します。  |
+
+## SIMVRPAAcceleration
+![timeline16](resources/timeline16.png)
+
+Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Accelerate Axis　123 | 0.5 | 4本のシリンダのうち、縦に伸びている3本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。  |
+| Accelerate Axis　4| 0.5 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 |
+| Revert Flg  | FALSE | チェックをつけると、OnBehaviourPlay時のシリンダーの加速度を保持し、OnBehaviourPause時に保持した加速度に戻します。  |
+
+## SIMVRPASinWave
+![timeline17](resources/timeline17.png)
+
+開始角度と終了角度を設定したSin波を作成するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
+| Step | 1.0 | Start AngleからEnd Angleまでどれくらいの角度で刻んでいくのかを設定します。  |
+| Start Angle | 0 | SIn波の開始角度を設定します。単位はDegreeで初期値は0,最小値0,最大値360です。  |
+| End Angle | 0 | SIn波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
+| Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
+
+## SIMVRPACosWave
+![timeline18](resources/timeline18.png)
+
+開始角度と終了角度を設定したCos波を作成するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
+| Step | 1.0 | Start AngleからEnd Angleまでどれくらいの角度で刻んでいくのかを設定します。  |
+| Start Angle | 0 | Cos波の開始角度を設定します。単位はDegreeで初期値は0,最小値0,最大値360です。  |
+| End Angle | 0 | Cos波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
+| Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
+
+## SIMVRPAQuake
+![timeline19](resources/timeline19.png)
+
+最大値と最小値を設定したランダムな振動を作成するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
+| MAX | 1.0 | 乱数の最大値を設定します。  |
+| MIN | -1.0 | 乱数の最大値を設定します。  |
