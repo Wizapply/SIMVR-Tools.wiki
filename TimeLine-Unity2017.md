@@ -183,8 +183,8 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Mover |  | HierarchyのSIMVRSystemを設定します。 |
 | Csvrownum | 0 | 外部csv接続番号です。(未実装) |
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
-| MAX | 1.0 | 乱数の最大値を設定します。  |
-| MIN | -1.0 | 乱数の最大値を設定します。  |
+| Max | 1.0 | 乱数の最大値を設定します。  |
+| Min | -1.0 | 乱数の最大値を設定します。  |
 
 ## SIMVRPASpring
 ![timeline20](resources/timeline20.png)
