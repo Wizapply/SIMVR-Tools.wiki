@@ -13,6 +13,7 @@
 - [SIMVRPASinWave](TimeLine-Unity2017#simvrpasinwave)
 - [SIMVRPACosWave](TimeLine-Unity2017#simvrpacoswave)
 - [SIMVRPAQuake](TimeLine-Unity2017#simvrpaquake)
+- [SIMVRPASpring](TimeLine-Unity2017#simvrpaspring)
 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -154,6 +155,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Start Angle | 0 | SIn波の開始角度を設定します。単位はDegreeで初期値は0,最小値0,最大値360です。  |
 | End Angle | 0 | SIn波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
 | Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
+| Pingpong Flg  | FALSE | チェックをつけると、End Angleに到達後、Start Angleまで往復します。Randの周期はStartAngleまで戻るまでが1周期となります。|
 
 ## SIMVRPACosWave
 ![timeline18](resources/timeline18.png)
@@ -169,6 +171,7 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Start Angle | 0 | Cos波の開始角度を設定します。単位はDegreeで初期値は0,最小値0,最大値360です。  |
 | End Angle | 0 | Cos波の終了角度を設定します。単位Degreeで初期値は0,最小値0,最大値360です。  |
 | Rand Flg  | FALSE | チェックをつけると、1周期が終わるたびに0～Stepの間でint型のランダム値を生成し、次回周期で使用します。  |
+| Pingpong Flg  | FALSE | チェックをつけると、End Angleに到達後、Start Angleまで往復します。Randの周期はStartAngleまで戻るまでが1周期となります。|
 
 ## SIMVRPAQuake
 ![timeline19](resources/timeline19.png)
@@ -182,3 +185,16 @@ Timeline実行中にSIMVRのシリンダーの加速度を動的に変更するP
 | Axis |  | Roll,Pitch,Yaw,Heave,Sway,Surgeから任意の軸を選択します。　|
 | MAX | 1.0 | 乱数の最大値を設定します。  |
 | MIN | -1.0 | 乱数の最大値を設定します。  |
+
+## SIMVRPASpring
+![timeline20](resources/timeline20.png)
+
+バネのような動きを作成するPlayableTrackです。
+
+| パラメータ名 | デフォルト | 解説 |
+|-----------|-----------|:------------|
+| Mover |  | HierarchyのSIMVRSystemを設定します。 |
+| Csvrownum | 0 | 外部csv接続番号です。(未実装) |
+| Power | 0.0 | バネが引っ張られる強さを設定します。初期値は0.0,最小値-5.0,最大値5.0です。 |
+| Accel Factor | 0.0 |  バネの加速度を設定します。 初期値は0.0,最小値-1.0,最大値1.0です。 |
+| Damping | 0.0 |  バネの減衰度を設定します。 初期値は0.0,最小値-1.0,最大値1.0です。 |
