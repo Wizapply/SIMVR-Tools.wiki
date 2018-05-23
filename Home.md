@@ -39,7 +39,8 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 | 自遊空間NEXT蒲田西口店 | [SIMVRPJKAAR0R34](http://simvr01.com/simvrkeygen/?sl=SIMVRPJKAAR0R34) | 
 | リクルートATL | [SIMVRQ9CFY4NC3E](http://simvr01.com/simvrkeygen/?sl=SIMVRQ9CFY4NC3E) |
 | Future Tech Hub | [SIMVRA55NEEPB5A](http://simvr01.com/simvrkeygen/?sl=SIMVRA55NEEPB5A) |
-| しのびや.com開発 | [SIMVRAA5J8LDV50](http://simvr01.com/simvrkeygen/?sl=SIMVRAA5J8LDV50) |
+| しのびや.com本社 | [SIMVRAA5J8LDV50](http://simvr01.com/simvrkeygen/?sl=SIMVRAA5J8LDV50) |
+※開発者ライセンスを受けていれば、通常SIMVR筐体後ろに記載しております。
 
 # SIMVR動作パラメータについて
 SIMVRに与えるパラメータについての解説です。
