@@ -21,7 +21,7 @@
 ## SIMVR用Timelineのセットアップ
 1. [**こちら**](https://github.com/Wizapply/SIMVR-Tools/wiki/GEUnity)のwikiを参照して、Unity向けにセットアップを行います。
 
-2. Unityエディタのメニューバーから`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
+2. Unityエディタのメニューバーから`GameObject`→`SIMVR`→`Add SIMVRSystem Object`をクリックしてシーンにSIMVRSystemを追加します。
 ![timeline01](resources/timeline01.png)  
 
 3. Sceneに追加されたSIMVRSystemのInspectorウィンドウで`SIMVR Mover`を右クリックし`Remove Component`を選択します。
@@ -32,7 +32,7 @@
 
 ![timeline03](resources/timeline03.png)  
 
-5. SIMVR Time Line Moveの`Tracking Object`に追尾させたいターゲットのGameObjectを設定します。SIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
+5. SIMVR Time Line MoverでSIMVRのシリンダーの速度をScene実行中に変更させたい場合は`Speed Change`のチェックボックスをONにします。同様に、加速度を変更させたい場合は`Accelerate Change`をONにします。
 
 ![timeline04](resources/timeline04.png)  
 
@@ -40,7 +40,7 @@
 
 ![timeline05](resources/timeline05.png)  
 
-7. Unityエディタのメニューバーから`Window`→`Timeline`を選択し、Timeｌineウィンドウを表示させます。
+7. Unityエディタのメニューバーから`Window`→`Sequencing`→`Timeline`を選択し、Timelineウィンドウを表示させます。
 
 ![timeline06](resources/timeline06.png)  
 ![timeline07](resources/timeline07.png)  
@@ -54,6 +54,9 @@
 ![timeline09](resources/timeline09.png)
 
 10. 配置したそれぞれのクリップのパラメータを設定します。
+***各クリップごとに必ずMoverを設定をしてください***
+![timeline21](resources/timeline21.png)
+
 11. SIMVRSystemのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
 
 ![timeline10](resources/timeline10.png)
