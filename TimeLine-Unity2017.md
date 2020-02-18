@@ -55,6 +55,7 @@
 
 10. 配置したそれぞれのクリップのパラメータを設定します。
 ***各クリップごとに必ずMoverを設定をしてください***
+
 ![timeline21](resources/timeline21.png)
 
 11. SIMVRSystemのInspectorウィンドウで. `Add Component`をクリックし、`Playable Director`をアタッチします。
