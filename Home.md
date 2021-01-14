@@ -62,7 +62,7 @@ SIMVRに与えるパラメータについての解説です。
 | Speed Yaw | SIMVRDataPacket.speedAxis4 | 4本のシリンダのうち、横に伸びている1本のシリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 | 
 | Accelerate Yaw | SIMVRDataPacket.accelAxis4 | 4本のシリンダのうち、横に伸びている1本のシリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 | 
 | Rotation Motion Ratio | rotationMotionRatio | Roll,Pitch,Yawの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。 | 
-| Gravity Motion Ratio | gravityMotionRatio | Heave,Sway,Surgeの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。6DOFの場合、※G値をRotation加算しない場合0.0を指定します。 | 
+| Gravity Motion Ratio | gravityMotionRatio | Heave,Sway,Surgeの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。※6DOFの場合、G値をRotation加算しない場合0.0を指定します。 | 
 
 SIMVRの状態についての解説です。
 
