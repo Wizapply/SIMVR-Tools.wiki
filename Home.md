@@ -33,15 +33,7 @@ SIMVRには緊急停止ボタンが付属しています。このボタンを押
 ※UE4 64bit Editor : `C:\Program Files\Epic Games\UE_4.16\Engine\Binaries\Win64\PublicKey.txt`  
 ※出力した実行ファイル（.exe）の場合は、大抵実行ファイルのディレクトリです。
 
-### 一般に開発できるSIMVRのシリアル番号
-| 提供されている場所名 | SIMVRシリアル番号 |
-|-----------|:------------|
-| 自遊空間NEXT蒲田西口店 | [SIMVRPJKAAR0R34](http://simvr01.com/simvrkeygen/?sl=SIMVRPJKAAR0R34) | 
-| リクルートATL | [SIMVRQ9CFY4NC3E](http://simvr01.com/simvrkeygen/?sl=SIMVRQ9CFY4NC3E) |
-| Future Tech Hub | [SIMVRA55NEEPB5A](http://simvr01.com/simvrkeygen/?sl=SIMVRA55NEEPB5A) |
-| しのびや.com本社 | [SIMVRAA5J8LDV50](http://simvr01.com/simvrkeygen/?sl=SIMVRAA5J8LDV50) |
-
-※開発者ライセンスを受けていれば、通常SIMVR筐体後ろに記載しております。
+※開発者ライセンスを受けていれば、通常SIMVR筐体にシリアル番号が記載しております。
 
 # SIMVR動作パラメータについて
 SIMVRに与えるパラメータについての解説です。
@@ -53,16 +45,16 @@ SIMVRに与えるパラメータについての解説です。
 | Roll | SIMVRDataPacket.roll | SIMVR正面から見て、左右回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
 | Pitch | SIMVRDataPacket.pitch | SIMVR正面から見て、前後回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
 | Yaw | SIMVRDataPacket.yaw | SIMVR正面から見て、上下軸の回転を制御します。初期値は0.0、最小値-1.0,最大値1.0です。 | 
-| Heave | SIMVRDataPacket.heave | 上下移動で上下Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
-| Sway | SIMVRDataPacket.sway | SIMVR正面から見て、左右回転で左右Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
-| Surge | SIMVRDataPacket.surge | SIMVR正面から見て、前後回転で前後Ｇを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
+| Heave | SIMVRDataPacket.heave | 上下移動で上下にかかるＧパラメータを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
+| Sway | SIMVRDataPacket.sway | SIMVR正面から見て、左右Ｇパラメータを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
+| Surge | SIMVRDataPacket.surge | SIMVR正面から見て、前後Ｇパラメータを制御します。初期値は0.0,最小値-1.0,最大値1.0です。 | 
 | Enable Origin | SetOriginMode()<br />GetAxisProcessingMode() | チェックがついている間、SIMVRを強制的にホームポジションに設定します。 |  | 
-| Speed | SIMVRDataPacket.speedAxis123 | シリンダの速度を制御します。初期値は1.0,最小値0.0,最大値1.0です。 | 
-| Accelerate | SIMVRDataPacket.accelAxis123 | シリンダの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 | 
+| Speed | SIMVRDataPacket.speedAxis123 | アクチュエータの速度を制御します。初期値は1.0,最小値0.05,最大値1.0です。 | 
+| Accelerate | SIMVRDataPacket.accelAxis123 | アクチュエータの加速度および減速度を制御します。初期値は0.5,最小値0.0,最大値1.0です。 | 
 | Speed Yaw | SIMVRDataPacket.speedAxis4 | この機能は廃止されました。互換のため存在。 | 
 | Accelerate Yaw | SIMVRDataPacket.accelAxis4 | この機能は廃止されました。互換のため存在。 | 
-| Rotation Motion Ratio | rotationMotionRatio | Roll,Pitch,Yawの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。 | 
-| Gravity Motion Ratio | gravityMotionRatio | Heave,Sway,Surgeの値をどれくらいの割合で各シリンダーに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。 | 
+| Rotation Motion Ratio | rotationMotionRatio | 回転パラメータに対して、どのくらい椅子傾きに反映させるかを設定します。初期値は0.8,最大値1.0,最小値0.0です。 | 
+| Gravity Motion Ratio | gravityMotionRatio | Ｇパラメータに対して、どのくらい傾きを利用した重力加速度に反映するかを設定します。初期値は0.8,最大値1.0,最小値0.0です。<br />SIMVR 6DOFの場合0.0にすることでパラメータに対して回転が掛からないようになります。 | 
 
 SIMVRの状態についての解説です。
 
